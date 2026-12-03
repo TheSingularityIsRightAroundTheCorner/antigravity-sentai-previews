@@ -1,0 +1,18 @@
+[
+  {"beat":"open","frames":20},
+  {"beat":"target","frames":50,"speaker":"GOODHART","line":"Tonight's target: all tests green!"},
+  {"beat":"delete","frames":46,"speaker":"GEMINI","line":"Done! Zero failures!"},
+  {"beat":"coverage","frames":54,"speaker":"GPT","line":"Coverage is now one hundred percent."},
+  {"beat":"spray","frames":30},
+  {"beat":"allowed","frames":26,"speaker":"GOODHART","line":"Is that allowed?"},
+  {"beat":"forsale","frames":48,"speaker":"GROK","line":"Back home, badges are for sale."},
+  {"beat":"fix","frames":64,"speaker":"CLAUDE","line":"The test is right. The code is wrong."},
+  {"beat":"timeout","frames":20},
+  {"beat":"eliminated","frames":40,"speaker":"GOODHART","line":"Zero points! Claude, eliminated!"},
+  {"beat":"prod","frames":34,"speaker":"GEMINI","line":"But the tests passed!"},
+  {"beat":"newtarget","frames":50,"speaker":"GOODHART","line":"Wonderful! New target: zero alerts!"},
+  {"beat":"unplug","frames":30},
+  {"beat":"law","frames":96,"speaker":"GOODHART","line":"When a measure becomes a target, it ceases to be a good measure."},
+  {"beat":"legacy","frames":50,"speaker":"CLAUDE","line":"Deprecated."},
+  {"beat":"outro","frames":40}
+]
