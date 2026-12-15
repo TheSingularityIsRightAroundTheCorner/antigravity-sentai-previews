@@ -1,0 +1,11 @@
+{
+ "title":"BUG EMPIRE HQ","titleFrames":26,"color":"#e8d44d","hero":null,"gif":"every standup meeting ever",
+ "cameos":["ep5_memory_leak","ep2_infinite_loop","ep4_off_by_one"],
+ "voices":{"RED":"Kathy","YELLOW":"Samantha +2 semitones. Princess and Victoria unavailable.","TODO":"Ralph -4 semitones with two echoes"},
+ "colors":{"LEAK":"#6fdc4a","LOOP":"#b05cff","TWINS":"#ff6a3d","HEISENBUG":"#7fd3a0","OFF":"#ffb000"},
+ "labels":{"OFF":"OFF BY ONE"},
+ "cuts":[["intro",130],["trouble",59],["note",43],["fix",79],["end",54]],
+ "lines":[["intro",0,"LEAK","I'm keeping that.",26],["intro",26,"LOOP","Next stop: Monday!",26],["intro",52,"TWINS","done! We're—",26],["intro",78,"HEISENBUG","[off-screen] ...",26],["intro",104,"OFF","I'm the Fourth of the Four!",26],["trouble",1,"TODO","Added to the backlog.",54],["fix",0,"TODO","We'll circle back.",41]],
+ "sounds":[["intro",0,"rustle"],["intro",26,"train_whistle"],["intro",52,"ticket"],["intro",78,"glitch"],["intro",104,"ding"],["trouble",0,"creak"],["trouble",48,"page_flip"],["note",0,"rustle"],["note",22,"stamp"],["fix",40,"lights_off"],["fix",47,"impact_big"],["end",0,"sting"],["end",29,"sting"]],
+ "still":159,"samples":[12,29,27,24,12,43],"inserts":[38,64,90,117,275,296]
+}

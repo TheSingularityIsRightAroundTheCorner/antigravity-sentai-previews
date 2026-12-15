@@ -1,0 +1,7 @@
+{
+ "title":"HEISENBUG","color":"#7fd3a0","hero":"gemini","gif":"the bug vanishes the moment you debug it",
+ "cuts":[["intro",71],["trouble",91],["fix",80],["tag",89],["end",54]],
+ "lines":[["intro",19,"HEISENBUG","[off-screen] Look at me!",43],["trouble",10,"HEISENBUG","[off-screen] No— don't look!",39],["fix",0,"GEMINI","Cameras off, darling.",31],["fix",31,"CLAUDE","Line 42. 03:14:07.",37],["tag",1,"HEISENBUG","You weren't even looking...",46],["tag",48,"GPT","Don't watch it. Log it.",40]],
+ "sounds":[["intro",9,"glitch"],["intro",45,"pop"],["trouble",11,"glitch"],["trouble",43,"shutter"],["trouble",62,"glitch"],["fix",24,"lights_off"],["fix",40,"ticket"],["fix",67,"clunk"],["tag",34,"creak"],["tag",76,"ding"],["end",0,"sting"],["end",29,"sting"]],
+ "still":60,"samples":[60,16,73,60,12,43],"inserts":[27,121,210,109,144,226]
+}

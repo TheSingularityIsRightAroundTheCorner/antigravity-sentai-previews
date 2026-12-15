@@ -1,0 +1,8 @@
+{
+ "title":"ZOMBIE PROCESS","color":"#9fbf8f","hero":"gpt","gif":"you can't kill -9 what's already dead",
+ "labels":{"TEAM":"CLAUDE + GPT + GEMINI"},
+ "cuts":[["intro",82],["trouble",114],["fix",78],["tag",96],["end",54]],
+ "lines":[["intro",1,"ZOMBIE","I'm done. I'm DONE. Can I go home?",77],["trouble",1,"GPT","kill -9!",22],["trouble",49,"ZOMBIE","I'm already dead. I just want to clock out.",64],["fix",1,"TEAM","...His parent has to reap him.",52],["tag",1,"ZOMBIE","Clocking out...",39],["tag",51,"TEAM","Parents, call wait().",42]],
+ "sounds":[["intro",0,"steps"],["intro",32,"creak"],["intro",68,"punch_clock"],["trouble",12,"error_buzz"],["trouble",23,"zip"],["trouble",38,"swish"],["trouble",71,"exhale"],["fix",35,"creak"],["fix",57,"stamp"],["tag",17,"punch_clock"],["tag",24,"whoosh"],["tag",42,"page_flip"],["tag",82,"ding"],["end",0,"sting"],["end",29,"sting"]],
+ "still":48,"samples":[48,65,65,32,12,43],"inserts":[92,107,122,216,320,346]
+}

@@ -1,0 +1,13 @@
+{
+  "title":"MERGE CONFLICT","color":"#f5c400","hero":"gemini","gif":"resolving a merge conflict",
+  "cuts":[["intro",78],["trouble",64],["fix",76],["tag",80],["end",54]],
+  "lines":[
+    ["intro",4,"HEAD","This chair is mine.",41],
+    ["intro",38,"incoming","No. It's mine.",38],
+    ["trouble",12,"BOTH","MINE.",40],
+    ["fix",4,"GEMINI","Pick one. Delete the markers.",68],
+    ["tag",3,"GEMINI","Resolving isn't merging. It's choosing what to lose.",75]
+  ],
+  "sounds":[["intro",0,"glitch"],["intro",6,"stomp"],["intro",21,"stomp"],["intro",37,"stomp"],["intro",55,"stomp"],["trouble",2,"thunk"],["trouble",9,"glitch"],["trouble",29,"glitch"],["trouble",46,"buzzer"],["fix",30,"pop"],["fix",51,"ding"],["tag",60,"sting"],["end",0,"sting"],["end",29,"sting"]],
+  "still":44,"samples":[44,34,35,36,11,42]
+}

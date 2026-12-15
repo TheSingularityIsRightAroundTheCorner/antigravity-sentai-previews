@@ -1,0 +1,7 @@
+{
+ "title":"SPAGHETTI CODE","color":"#f3c26b","hero":"gpt","gif":"reading legacy code: 412 pages. fixing it: 1 line",
+ "cuts":[["intro",92],["trouble",76],["fix",78],["tag",136],["end",54]],
+ "lines":[["intro",1,"SPAGHETTI","Don't touch it. It works.",44],["intro",45,"SPAGHETTI","As I was saying— GOTO 10!",47],["trouble",3,"CLAUDE","I need to understand all of it first.",70],["tag",1,"SPAGHETTI","...nobody was supposed to touch that line.",62],["tag",64,"GPT","You don't need all 412 pages. Just the one line.",71]],
+ "sounds":[["intro",0,"gurgle"],["intro",54,"glitch"],["trouble",0,"rustle"],["trouble",12,"page_flip"],["trouble",23,"page_flip"],["trouble",31,"page_flip"],["trouble",42,"page_flip"],["trouble",49,"page_flip"],["trouble",60,"clunk"],["fix",0,"steps"],["fix",22,"zip"],["fix",42,"swish"],["fix",54,"swish"],["fix",68,"thunk"],["tag",6,"creak"],["tag",52,"exhale"],["tag",116,"ding"],["end",0,"sting"],["end",29,"sting"]],
+ "still":26,"samples":[26,63,58,89,12,43],"inserts":[70,124,202,271,305,319]
+}

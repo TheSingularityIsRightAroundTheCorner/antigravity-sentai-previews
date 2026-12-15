@@ -1,0 +1,7 @@
+{
+  "title":"NULL POINTER SOLDIERS","color":"#c8ccd2","hero":"gpt","gif":"ぬるぽ → ガッ",
+  "cuts":[["intro",68],["trouble",84],["fix",62],["tag",88],["end",54]],
+  "lines":[["intro",18,"SQUAD","ぬるぽ!",37],["trouble",9,"GPT","That doesn't hurt. Your pointer has no point!",72],["fix",17,"GPT","GAH!",30],["tag",1,"LAST","ぬるぽ…",23],["tag",25,"GPT","Check for null before you point.",60]],
+  "sounds":[["intro",0,"march"],["trouble",2,"thunk"],["trouble",6,"thunk"],["trouble",10,"thunk"],["trouble",14,"thunk"],["fix",21,"whoosh"],["fix",24,"impact_big"],["tag",22,"stomp"],["end",0,"sting"],["end",29,"sting"]],
+  "still":28,"samples":[28,11,28,16,12,43]
+}

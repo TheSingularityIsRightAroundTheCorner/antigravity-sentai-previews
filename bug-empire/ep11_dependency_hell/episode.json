@@ -1,0 +1,8 @@
+{
+ "titleFrames":43,"title":"DEPENDENCY HELL","color":"#c08a4e","hero":"gemini","gif":"one tiny package holding everything up",
+ "labels":{"CORE1":"needs core@1","CORE2":"needs core@2"},"colors":{"LEFT-PAD":"#e0c9a6"},
+ "cuts":[["intro",109],["trouble",68],["fix",80],["tag",71],["end",54]],
+ "lines":[["intro",1,"DEPENDENCY HELL","I can't move without them!",43],["intro",44,"CORE1","I need v1!",23],["intro",68,"CORE2","I need v2!",23],["trouble",1,"LEFT-PAD","One more word and I unpublish myself.",65],["fix",1,"GEMINI","Just ship it.",24],["fix",27,"LEFT-PAD","That's three.",23],["tag",1,"LEFT-PAD","Told you.",26],["tag",30,"GPT","Pin your versions.",38]],
+ "sounds":[["intro",0,"creak"],["intro",40,"pop"],["intro",66,"pop"],["intro",87,"error_buzz"],["trouble",0,"rustle"],["trouble",44,"creak"],["fix",4,"steps"],["fix",44,"pop"],["fix",54,"box_crash"],["tag",13,"rustle"],["tag",57,"ding"],["end",0,"sting"],["end",29,"sting"]],
+ "still":26,"samples":[26,30,64,46,12,43],"inserts":[52,77,98,215,254,270]
+}

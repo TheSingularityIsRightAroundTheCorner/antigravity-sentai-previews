@@ -1,0 +1,8 @@
+{
+ "title":"RACE CONDITION","color":"#ff6a3d","hero":"gemini","gif":"two threads, one variable",
+ "voices":{"RED":"Kathy","YELLOW":"Samantha +2 semitones. Princess and Victoria unavailable."},
+ "cuts":[["intro",60],["trouble",63],["fix",80],["tag",92],["end",54]],
+ "lines":[["intro",9,"TWINS","first! We're—",39],["trouble",11,"TWINS","Mine! Mine!",40],["fix",1,"GEMINI","One at a time, please.",43],["tag",1,"TWINS","...we each get a turn?",39],["tag",42,"GEMINI","A lock, darling. Not a race.",49]],
+ "sounds":[["intro",0,"steps"],["intro",8,"whistle"],["trouble",0,"whoosh"],["trouble",18,"glitch"],["trouble",40,"buzzer"],["fix",18,"clunk"],["fix",29,"ticket"],["fix",45,"ticket"],["fix",63,"ding"],["tag",0,"pop"],["tag",77,"sting"],["end",0,"sting"],["end",29,"sting"]],
+ "still":32,"samples":[32,38,39,23,12,43],"inserts":[144,182,200,204,215,264]
+}

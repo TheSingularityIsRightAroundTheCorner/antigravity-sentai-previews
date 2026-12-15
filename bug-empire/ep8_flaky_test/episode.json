@@ -1,0 +1,8 @@
+{
+ "title":"FLAKY TEST","color":"#f2f2f2","hero":"gpt","gif":"retrying CI until it's green",
+ "labels":{"YES":"FLAKY","NO":"FLAKY"},
+ "cuts":[["intro",78],["trouble",84],["fix",79],["tag",80],["end",54]],
+ "lines":[["intro",6,"YES","Yes!",18],["intro",28,"NO","...No.",19],["intro",52,"YES","...Yes?",22],["trouble",35,"GEMINI","Flawless, darling!",42],["fix",8,"GPT","Line up.",27],["tag",2,"YES","I'm... reliable?",38],["tag",43,"GPT","Retry isn't a fix.",35]],
+ "sounds":[["intro",0,"whistle"],["intro",24,"coin"],["intro",25,"crunch"],["intro",48,"coin"],["intro",49,"crunch"],["trouble",4,"thunk"],["trouble",14,"thunk"],["trouble",24,"thunk"],["trouble",30,"ding"],["trouble",34,"shutter"],["trouble",57,"error_buzz"],["fix",0,"steps"],["fix",26,"clunk"],["fix",39,"ticket"],["fix",58,"coin"],["fix",66,"thunk"],["tag",15,"ding"],["tag",68,"sting"],["end",0,"sting"],["end",29,"sting"]],
+ "still":16,"samples":[16,71,49,21,12,43],"inserts":[35,119,233,163,177,189,251,275,302]
+}

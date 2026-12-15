@@ -1,0 +1,12 @@
+{
+  "title": "MEMORY LEAK",
+  "color": "#6fdc4a",
+  "hero": "gpt",
+  "gif": "the GC can't free what you still reference",
+  "cuts": [["intro", 82], ["trouble", 82], ["fix", 80], ["tag", 76], ["end", 54]],
+  "lines": [["intro", 4, "LEAK", "I'm keeping that. And that.", 74], ["trouble", 5, "LEAK", "Why… can't… I… move…", 71], ["fix", 2, "GPT", "Letting go isn't losing.", 45], ["fix", 47, "LEAK", "...I'll remember you.", 33], ["tag", 2, "GPT", "Hold every reference and you crash.", 70]],
+  "sounds": [["intro", 6, "rustle"], ["intro", 22, "drip"], ["intro", 40, "rustle"], ["intro", 64, "drip"], ["trouble", 0, "gurgle"], ["trouble", 42, "creak"], ["trouble", 65, "drip"], ["fix", 20, "snip"], ["fix", 23, "snip"], ["fix", 26, "snip"], ["fix", 29, "snip"], ["fix", 32, "snip"], ["fix", 43, "swish"], ["fix", 64, "ding"], ["tag", 57, "sting"], ["end", 0, "sting"], ["end", 29, "sting"]],
+  "still": 56,
+  "samples": [56, 10, 46, 35, 12, 43],
+  "inserts": [139, 196, 233]
+}

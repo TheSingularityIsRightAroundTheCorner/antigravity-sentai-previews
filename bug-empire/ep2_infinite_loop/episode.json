@@ -1,0 +1,11 @@
+{
+  "title": "INFINITE LOOP",
+  "color": "#b05cff",
+  "hero": "claude",
+  "gif": "when you forget the break condition",
+  "cuts": [["intro", 68], ["trouble", 84], ["fix", 70], ["tag", 56], ["end", 54]],
+  "lines": [["intro", 5, "LOOP", "Next stop: Monday!", 59], ["trouble", 5, "LOOP", "Next stop: Monday!", 59], ["fix", 9, "CLAUDE", "break;", 24], ["fix", 34, "LOOP", "Next stop... last stop?", 36], ["tag", 5, "CLAUDE", "Write the exit first.", 46]],
+  "sounds": [["intro", 0, "train_whistle"], ["intro", 10, "beep_loop"], ["trouble", 0, "beep_loop"], ["trouble", 10, "horns"], ["trouble", 43, "horns"], ["fix", 17, "pop"], ["fix", 47, "clunk"], ["fix", 51, "exhale"], ["tag", 0, "steps"], ["tag", 38, "sting"], ["end", 0, "sting"], ["end", 29, "sting"]],
+  "still": 31,
+  "samples": [31, 34, 32, 35, 12, 43]
+}
